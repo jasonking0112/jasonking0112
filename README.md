@@ -86,36 +86,6 @@ web protocols.
 
 ------------------------------------------------------------------------
 
-## 📈 GitHub at a Glance
-
-```{=html}
-<p align="center">
-```
-`<img
-    src="https://github-readme-stats.vercel.app/api?username=jasonking0112&show_icons=true&theme=tokyonight&hide_border=true"
-    height="165"
-    alt="Jason King's GitHub statistics"
-  />`{=html} `<img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jasonking0112&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
-    alt="Most-used programming languages"
-  />`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img
-    src="https://streak-stats.demolab.com?user=jasonking0112&theme=tokyonight&hide_border=true"
-    alt="GitHub contribution streak"
-  />`{=html}
-```{=html}
-</p>
-```
-
-------------------------------------------------------------------------
-
 ## 🎯 What I'm Focused On
 
 -   Building robust, maintainable full-stack applications.
@@ -132,12 +102,5 @@ I'm interested in connecting with developers, founders, and engineering
 teams working on challenging products and meaningful technology.
 
 [![GitHub](https://img.shields.io/badge/GitHub-jasonking0112-181717?style=for-the-badge&logo=github)](https://github.com/jasonking0112)
+[![Gmail](https://img.shields.io/badge/GitHub-jason%20king-181717?style=for-the-badge&logo=gmail)](jason.king0112@gmail.com)
 
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}Building great software. Engineering scalable systems.
-Exploring Web3.`</strong>`{=html}
-```{=html}
-</p>
-```
