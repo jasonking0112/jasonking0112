@@ -102,5 +102,9 @@ I'm interested in connecting with developers, founders, and engineering
 teams working on challenging products and meaningful technology.
 
 [![GitHub](https://img.shields.io/badge/GitHub-jasonking0112-181717?style=for-the-badge&logo=github)](https://github.com/jasonking0112)
-[![Gmail](https://img.shields.io/badge/GitHub-jason%20king-181717?style=for-the-badge&logo=gmail)](jason.king0112@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-jason.king0112%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jason.king0112@gmail.com)
+
+<p align="center">
+  <strong>Building great software. Engineering scalable systems. Exploring Web3.</strong>
+</p>
 
