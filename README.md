@@ -2,14 +2,6 @@
 <img src="https://count.getloli.com/@Hunterdii?name=ralphleyga67625520&theme=gelbooru&darkmode=0&num=67625520&padding=8"  width="600"> 
 </div>
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=jasonking0112&theme=github-compact&hide_border=true&area=true"
-    width="100%"
-    alt="GitHub Contribution Activity Graph"
-  />
-</p>
-
 # 👋 Hi, I'm Jason King
 
 ### Senior Full-Stack & Blockchain Developer \| Web3 Engineer
